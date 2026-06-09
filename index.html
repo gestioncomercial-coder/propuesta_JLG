@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>JLG Logistic Group × Xperts Consulting — Propuesta TOTVS 2026</title>
+<title>JLG Logistic Group S.A. × Xperts Consulting S.A. — Propuesta ERP Protheus 2026</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800;900&family=Barlow:wght@300;400;500;600;700&family=Barlow+Semi+Condensed:wght@500;600;700&display=swap" rel="stylesheet">
@@ -15,6 +15,8 @@
     --azul-cielo: #e6f6fb;
     --celeste: #1AB2E8;
     --celeste-claro: #5CCDF0;
+    
+    
     --blanco: #ffffff;
     --gris-claro: #f4f6f9;
     --gris: #dde3ec;
@@ -117,7 +119,7 @@
     border-radius: 8px; padding: 24px 20px;
     transition: all 0.3s;
   }
-  .hero-stat-card:hover { background: rgba(26,178,232,0.12); border-color: rgba(26,178,232,0.35); transform: translateY(-4px); }
+  .hero-stat-card:hover { background: rgba(26,178,232,0.1); border-color: rgba(26,178,232,0.35); transform: translateY(-4px); }
   .hero-stat-card .hsc-icon { font-size: 1.8rem; margin-bottom: 10px; }
   .hero-stat-card .hsc-val { font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 2rem; color: var(--celeste-claro); line-height: 1; margin-bottom: 4px; }
   .hero-stat-card .hsc-label { font-size: 0.80rem; color: rgba(255,255,255,0.6); line-height: 1.4; }
@@ -153,7 +155,6 @@
   .diag-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 52px; }
   .diag-card {
     background: var(--blanco); border-radius: 8px; padding: 30px 24px;
-    border-left: 4px solid var(--azul-medio);
     border: 1px solid var(--gris); border-left: 4px solid var(--azul-medio);
     transition: all 0.3s; position: relative; overflow: hidden;
   }
@@ -164,75 +165,75 @@
   .diag-text { font-size: 0.87rem; color: var(--gris-texto); line-height: 1.65; }
   .diag-badge { display: inline-flex; align-items: center; gap: 5px; margin-top: 14px; font-size: 0.72rem; font-weight: 700; color: #c0392b; background: rgba(192,57,43,0.08); padding: 4px 10px; border-radius: 3px; }
 
-  /* TOTVS ECOSYSTEM */
-  #ecosystem { background: var(--azul); position: relative; overflow: hidden; }
-  #ecosystem::before { content: ''; position: absolute; top: -150px; right: -150px; width: 600px; height: 600px; background: radial-gradient(circle, rgba(26,178,232,0.12), transparent 65%); border-radius: 50%; pointer-events: none; }
-  #ecosystem .section-title { color: var(--blanco); }
-  #ecosystem .section-intro { color: rgba(255,255,255,0.68); }
-  .eco-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 52px; }
-  .eco-card { background: rgba(255,255,255,0.07); border: 1.5px solid rgba(255,255,255,0.12); border-radius: 8px; padding: 28px 20px; text-align: center; transition: all 0.3s; }
-  .eco-card:hover { background: rgba(26,178,232,0.14); border-color: rgba(26,178,232,0.45); transform: translateY(-6px); }
-  .eco-icon { font-size: 2.2rem; margin-bottom: 14px; }
-  .eco-title { font-family: 'Barlow Semi Condensed', sans-serif; font-weight: 700; font-size: 0.95rem; color: var(--celeste-claro); margin-bottom: 8px; }
-  .eco-desc { font-size: 0.80rem; color: rgba(255,255,255,0.62); line-height: 1.6; }
-  .eco-connector { display: flex; align-items: center; justify-content: center; margin-top: 48px; gap: 0; }
-  .eco-connector-line { height: 2px; background: linear-gradient(90deg, transparent, var(--celeste), transparent); flex: 1; }
-  .eco-connector-badge { background: var(--celeste); color: var(--blanco); font-family: 'Barlow Semi Condensed', sans-serif; font-weight: 700; font-size: 0.75rem; letter-spacing: 1px; text-transform: uppercase; padding: 10px 28px; border-radius: 3px; white-space: nowrap; }
+  /* PROTHEUS SIZE */
+  #protheus-size { background: #0a0e1a; position: relative; overflow: hidden; }
+  #protheus-size::before { content: ''; position: absolute; top: -150px; right: -150px; width: 600px; height: 600px; background: radial-gradient(circle, rgba(26,178,232,0.1), transparent 65%); border-radius: 50%; pointer-events: none; }
+  #protheus-size .section-title { color: var(--blanco); }
+  #protheus-size .section-intro { color: rgba(255,255,255,0.65); }
+  .size-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 52px; }
+  .size-card {
+    background: rgba(255,255,255,0.05);
+    border: 1.5px solid rgba(255,255,255,0.08);
+    border-radius: 8px; padding: 32px 24px; text-align: center;
+    transition: all 0.3s;
+  }
+  .size-card:hover { background: rgba(26,178,232,0.10); border-color: rgba(26,178,232,0.4); transform: translateY(-6px); }
+  .size-val { font-family: 'Barlow Condensed', sans-serif; font-weight: 900; font-size: 3.5rem; color: var(--celeste); line-height: 1; margin-bottom: 8px; }
+  .size-label { font-family: 'Barlow Semi Condensed', sans-serif; font-weight: 600; font-size: 0.85rem; color: rgba(255,255,255,0.7); line-height: 1.5; }
 
-  /* SOLUCIONES */
-  #soluciones { background: var(--blanco); }
-  .sol-tab-nav { display: flex; gap: 0; background: var(--gris-claro); border-radius: 6px; padding: 5px; margin: 44px 0 0; width: fit-content; flex-wrap: wrap; }
-  .sol-tab { padding: 11px 20px; border-radius: 4px; cursor: pointer; font-family: 'Barlow Semi Condensed', sans-serif; font-weight: 600; font-size: 0.82rem; color: var(--gris-texto); border: none; background: transparent; transition: all 0.2s; display: flex; align-items: center; gap: 7px; letter-spacing: 0.3px; text-transform: uppercase; }
-  .sol-tab.active { background: var(--azul); color: var(--blanco); box-shadow: 0 4px 16px rgba(0,51,102,0.25); }
-  .sol-tab:hover:not(.active) { background: var(--gris); color: var(--azul); }
-  .sol-content { display: none; margin-top: 42px; }
-  .sol-content.active { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: start; animation: fadeUp 0.4s ease both; }
-  .sol-num { font-family: 'Barlow Condensed', sans-serif; font-weight: 900; font-size: 4.5rem; color: rgba(0,51,102,0.06); line-height: 1; margin-bottom: -18px; }
-  .sol-title { font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 1.9rem; color: var(--azul); margin-bottom: 6px; text-transform: uppercase; }
-  .sol-subtitle { font-family: 'Barlow Semi Condensed', sans-serif; font-size: 0.82rem; font-weight: 700; color: var(--celeste); letter-spacing: 1.5px; text-transform: uppercase; margin-bottom: 18px; }
-  .sol-desc { font-size: 0.97rem; color: var(--gris-texto); line-height: 1.75; margin-bottom: 24px; }
-  .sol-relevance { background: linear-gradient(135deg, #e8f2ff, #d4e8ff); border-left: 4px solid var(--azul-medio); border-radius: 6px; padding: 20px 22px; margin-bottom: 24px; }
-  .sol-relevance strong { display: block; font-family: 'Barlow Semi Condensed', sans-serif; font-weight: 700; font-size: 0.78rem; letter-spacing: 1.2px; text-transform: uppercase; color: var(--azul-medio); margin-bottom: 8px; }
-  .sol-relevance p { font-size: 0.88rem; color: #2a3a5a; line-height: 1.65; }
-  .sol-features { display: flex; flex-direction: column; gap: 9px; }
-  .sol-feature { display: flex; align-items: flex-start; gap: 10px; font-size: 0.88rem; color: #1a2b40; line-height: 1.5; }
-  .sol-feature::before { content: '▶'; color: var(--celeste); font-size: 0.6rem; flex-shrink: 0; margin-top: 4px; }
-  .sol-visual { position: sticky; top: 90px; }
-  .sol-visual-card { background: linear-gradient(160deg, var(--azul) 0%, var(--azul-medio) 100%); border-radius: 12px; padding: 36px 28px; color: var(--blanco); position: relative; overflow: hidden; box-shadow: var(--sombra-hover); }
-  .sol-visual-card::before { content: ''; position: absolute; bottom: -60px; right: -60px; width: 240px; height: 240px; background: radial-gradient(circle, rgba(26,178,232,0.22), transparent); border-radius: 50%; }
-  .svc-label { font-family: 'Barlow Semi Condensed', sans-serif; font-size: 0.70rem; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: var(--celeste-claro); margin-bottom: 14px; }
-  .svc-title { font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 1.5rem; margin-bottom: 24px; line-height: 1.2; text-transform: uppercase; }
-  .svc-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 22px; }
-  .svc-stat { background: rgba(255,255,255,0.10); border-radius: 6px; padding: 16px 12px; text-align: center; }
-  .svc-stat .val { font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 1.6rem; color: var(--celeste-claro); line-height: 1; margin-bottom: 4px; }
-  .svc-stat .lbl { font-size: 0.70rem; color: rgba(255,255,255,0.62); line-height: 1.3; }
-  .svc-tags { display: flex; flex-wrap: wrap; gap: 8px; }
-  .svc-tag { background: rgba(26,178,232,0.18); border: 1px solid rgba(26,178,232,0.35); color: var(--celeste-claro); font-family: 'Barlow Semi Condensed', sans-serif; font-size: 0.72rem; font-weight: 700; padding: 5px 12px; border-radius: 3px; text-transform: uppercase; letter-spacing: 0.5px; }
+  /* MÓDULOS */
+  #modulos { background: var(--blanco); }
+  .mod-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin-top: 52px; }
+  .mod-card {
+    background: var(--gris-claro); border-radius: 10px; padding: 28px 22px;
+    border: 1.5px solid var(--gris); transition: all 0.3s; position: relative; overflow: hidden;
+  }
+  .mod-card:hover { box-shadow: var(--sombra-hover); transform: translateY(-5px); background: var(--blanco); border-color: var(--celeste); }
+  .mod-card::after { content: ''; position: absolute; bottom: 0; left: 0; right: 0; height: 3px; background: linear-gradient(90deg, var(--celeste), var(--azul)); transform: scaleX(0); transition: transform 0.3s; }
+  .mod-card:hover::after { transform: scaleX(1); }
+  .mod-badge { display: inline-flex; align-items: center; gap: 6px; background: rgba(26,178,232,0.12); border: 1px solid rgba(26,178,232,0.3); color: var(--azul-medio); font-family: 'Barlow Semi Condensed', sans-serif; font-size: 0.68rem; font-weight: 700; padding: 4px 10px; border-radius: 3px; letter-spacing: 1px; text-transform: uppercase; margin-bottom: 14px; }
+  .mod-icon { font-size: 1.8rem; margin-bottom: 12px; }
+  .mod-title { font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 1.2rem; color: var(--azul); margin-bottom: 8px; text-transform: uppercase; }
+  .mod-desc { font-size: 0.85rem; color: var(--gris-texto); line-height: 1.65; margin-bottom: 14px; }
+  .mod-features { display: flex; flex-direction: column; gap: 6px; }
+  .mod-feature { display: flex; align-items: flex-start; gap: 8px; font-size: 0.80rem; color: #2a3a5a; line-height: 1.45; }
+  .mod-feature::before { content: '›'; color: var(--celeste); font-weight: 900; font-size: 1rem; flex-shrink: 0; margin-top: -1px; }
 
-  /* INTERCONEXION */
-  #interconexion { background: var(--gris-claro); }
-  .inter-grid { display: grid; grid-template-columns: 1fr 1.4fr; gap: 60px; align-items: center; margin-top: 52px; }
-  .inter-diagram { background: var(--blanco); border-radius: 12px; padding: 36px; box-shadow: var(--sombra); }
-  .inter-center { background: linear-gradient(135deg, var(--azul), var(--azul-medio)); border-radius: 50%; width: 96px; height: 96px; display: flex; flex-direction: column; align-items: center; justify-content: center; margin: 0 auto 28px; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 0.6rem; color: var(--celeste-claro); letter-spacing: 1px; text-transform: uppercase; text-align: center; box-shadow: 0 0 0 10px rgba(0,51,102,0.08); }
-  .inter-center .ic-icon { font-size: 1.8rem; margin-bottom: 4px; }
-  .inter-nodes { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
-  .inter-node { border: 2px solid var(--gris); border-radius: 8px; padding: 12px 14px; display: flex; align-items: center; gap: 10px; transition: all 0.2s; }
-  .inter-node:hover { border-color: var(--azul-medio); background: var(--azul-cielo); transform: scale(1.03); }
-  .in-icon { font-size: 1.3rem; }
-  .in-title { font-family: 'Barlow Semi Condensed', sans-serif; font-weight: 600; font-size: 0.80rem; color: var(--azul); }
-  .in-sub { font-size: 0.70rem; color: var(--gris-texto); }
-  .inter-arrow { display: flex; justify-content: center; color: var(--celeste); font-size: 1.5rem; margin-bottom: 10px; }
-  .inter-list { display: flex; flex-direction: column; gap: 20px; }
-  .inter-item { display: flex; gap: 16px; align-items: flex-start; }
-  .inter-item-icon { min-width: 46px; height: 46px; background: linear-gradient(135deg, var(--azul), var(--azul-medio)); border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 1.3rem; box-shadow: 0 4px 12px rgba(0,61,92,0.22); flex-shrink: 0; }
-  .it-title { font-family: 'Barlow Semi Condensed', sans-serif; font-weight: 700; font-size: 0.95rem; color: var(--azul); margin-bottom: 5px; }
-  .it-desc { font-size: 0.85rem; color: var(--gris-texto); line-height: 1.6; }
+  /* IA SECTION */
+  #ia { background: var(--gris-claro); }
+  .ia-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; margin-top: 52px; align-items: center; }
+  .ia-cards { display: flex; flex-direction: column; gap: 16px; }
+  .ia-card { background: var(--blanco); border-radius: 8px; padding: 22px 20px; border: 1.5px solid var(--gris); display: flex; gap: 16px; align-items: flex-start; transition: all 0.3s; }
+  .ia-card:hover { border-color: var(--celeste); box-shadow: var(--sombra); transform: translateX(4px); }
+  .ia-icon { min-width: 44px; height: 44px; background: linear-gradient(135deg, var(--azul), var(--azul-medio)); border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 1.3rem; flex-shrink: 0; }
+  .ia-title { font-family: 'Barlow Semi Condensed', sans-serif; font-weight: 700; font-size: 0.95rem; color: var(--azul); margin-bottom: 4px; }
+  .ia-desc { font-size: 0.82rem; color: var(--gris-texto); line-height: 1.6; }
+  .ia-visual { background: linear-gradient(160deg, var(--azul) 0%, var(--azul-medio) 100%); border-radius: 12px; padding: 36px 28px; color: var(--blanco); position: relative; overflow: hidden; box-shadow: var(--sombra-hover); }
+  .ia-visual::before { content: ''; position: absolute; bottom: -60px; right: -60px; width: 240px; height: 240px; background: radial-gradient(circle, rgba(26,178,232,0.2), transparent); border-radius: 50%; }
+  .ia-visual-label { font-family: 'Barlow Semi Condensed', sans-serif; font-size: 0.70rem; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: var(--celeste-claro); margin-bottom: 14px; }
+  .ia-visual-title { font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 1.6rem; margin-bottom: 24px; line-height: 1.2; text-transform: uppercase; }
+  .ia-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .ia-stat { background: rgba(255,255,255,0.10); border-radius: 6px; padding: 16px 12px; text-align: center; }
+  .ia-stat .val { font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 1.6rem; color: var(--celeste-claro); line-height: 1; margin-bottom: 4px; }
+  .ia-stat .lbl { font-size: 0.70rem; color: rgba(255,255,255,0.62); line-height: 1.3; }
+
+  /* USABILIDAD */
+  #usabilidad { background: var(--azul); position: relative; overflow: hidden; }
+  #usabilidad::before { content: ''; position: absolute; top: -150px; left: -150px; width: 500px; height: 500px; background: radial-gradient(circle, rgba(26,178,232,0.08), transparent 65%); border-radius: 50%; }
+  #usabilidad .section-title { color: var(--blanco); }
+  #usabilidad .section-intro { color: rgba(255,255,255,0.65); }
+  .usab-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 52px; }
+  .usab-card { background: rgba(255,255,255,0.07); border: 1.5px solid rgba(255,255,255,0.12); border-radius: 8px; padding: 28px 20px; text-align: center; transition: all 0.3s; }
+  .usab-card:hover { background: rgba(26,178,232,0.14); border-color: rgba(26,178,232,0.5); transform: translateY(-6px); }
+  .usab-icon { font-size: 2.2rem; margin-bottom: 14px; }
+  .usab-title { font-family: 'Barlow Semi Condensed', sans-serif; font-weight: 700; font-size: 0.95rem; color: var(--celeste-claro); margin-bottom: 8px; }
+  .usab-desc { font-size: 0.80rem; color: rgba(255,255,255,0.62); line-height: 1.6; }
 
   /* ROI */
   #roi { background: var(--blanco); }
   .roi-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 52px; }
   .roi-card { border: 1.5px solid var(--gris); border-radius: 8px; padding: 28px 22px; transition: all 0.3s; position: relative; overflow: hidden; }
-  .roi-card::after { content: ''; position: absolute; bottom: 0; left: 0; right: 0; height: 4px; background: linear-gradient(90deg, var(--azul), var(--celeste)); transform: scaleX(0); transition: transform 0.3s; }
+  .roi-card::after { content: ''; position: absolute; bottom: 0; left: 0; right: 0; height: 4px; background: linear-gradient(90deg, var(--celeste), var(--azul)); transform: scaleX(0); transition: transform 0.3s; }
   .roi-card:hover { box-shadow: var(--sombra-hover); transform: translateY(-4px); }
   .roi-card:hover::after { transform: scaleX(1); }
   .roi-num { font-family: 'Barlow Condensed', sans-serif; font-weight: 900; font-size: 3rem; color: var(--azul); line-height: 1; margin-bottom: 6px; }
@@ -240,27 +241,12 @@
   .roi-title { font-family: 'Barlow Semi Condensed', sans-serif; font-weight: 700; font-size: 0.92rem; color: var(--azul); margin-bottom: 10px; }
   .roi-desc { font-size: 0.84rem; color: var(--gris-texto); line-height: 1.65; }
 
-  /* STATS */
-  #stats { background: var(--azul-claro); padding: 60px 5%; }
+  /* STATS BAR */
+  #stats { background: var(--azul); padding: 60px 5%; }
   .stats-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; max-width: 1200px; margin: 0 auto; }
   .stat-item { text-align: center; padding: 20px; }
-  .stat-val { font-family: 'Barlow Condensed', sans-serif; font-weight: 900; font-size: 2.8rem; color: var(--blanco); line-height: 1; margin-bottom: 6px; }
-  .stat-desc { font-size: 0.85rem; font-weight: 600; color: rgba(255,255,255,0.82); line-height: 1.4; }
-
-  /* ROADMAP */
-  #roadmap { background: var(--azul); }
-  #roadmap .section-title { color: var(--blanco); }
-  #roadmap .section-intro { color: rgba(255,255,255,0.68); }
-  .roadmap-steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 52px; position: relative; }
-  .roadmap-steps::before { content: ''; position: absolute; top: 52px; left: 50px; right: 50px; height: 2px; background: linear-gradient(90deg, var(--celeste), rgba(255,255,255,0.3), var(--celeste)); z-index: 0; }
-  .roadmap-step { background: rgba(255,255,255,0.07); border: 1.5px solid rgba(255,255,255,0.12); border-radius: 8px; padding: 28px 22px; position: relative; z-index: 1; transition: all 0.3s; }
-  .roadmap-step:hover { background: rgba(26,178,232,0.12); border-color: rgba(26,178,232,0.4); transform: translateY(-4px); }
-  .step-bubble { width: 50px; height: 50px; background: var(--celeste); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-family: 'Barlow Condensed', sans-serif; font-weight: 900; font-size: 1.4rem; color: var(--blanco); margin-bottom: 20px; box-shadow: 0 4px 16px rgba(26,178,232,0.4); }
-  .step-phase { font-family: 'Barlow Semi Condensed', sans-serif; font-size: 0.70rem; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: var(--celeste-claro); margin-bottom: 8px; }
-  .step-title { font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 1.1rem; color: var(--blanco); margin-bottom: 16px; text-transform: uppercase; }
-  .step-items { display: flex; flex-direction: column; gap: 8px; }
-  .step-item { display: flex; align-items: flex-start; gap: 8px; font-size: 0.82rem; color: rgba(255,255,255,0.70); line-height: 1.4; }
-  .step-item::before { content: '→'; color: var(--celeste); font-weight: 700; flex-shrink: 0; }
+  .stat-val { font-family: 'Barlow Condensed', sans-serif; font-weight: 900; font-size: 2.8rem; color: var(--celeste); line-height: 1; margin-bottom: 6px; }
+  .stat-desc { font-size: 0.85rem; font-weight: 700; color: rgba(255,255,255,0.75); line-height: 1.4; }
 
   /* CONTACTO */
   #contacto { background: var(--gris-claro); }
@@ -278,10 +264,10 @@
   .form-group { margin-bottom: 16px; }
   .form-group label { display: block; font-family: 'Barlow Semi Condensed', sans-serif; font-size: 0.72rem; font-weight: 700; color: var(--azul); margin-bottom: 6px; letter-spacing: 0.8px; text-transform: uppercase; }
   .form-group input, .form-group select, .form-group textarea { width: 100%; padding: 11px 14px; border: 1.5px solid var(--gris); border-radius: 6px; font-family: 'Barlow', sans-serif; font-size: 0.87rem; color: var(--negro); outline: none; transition: border-color 0.2s; background: var(--blanco); }
-  .form-group input:focus, .form-group select:focus, .form-group textarea:focus { border-color: var(--azul-medio); box-shadow: 0 0 0 3px rgba(0,72,153,0.08); }
+  .form-group input:focus, .form-group select:focus, .form-group textarea:focus { border-color: var(--celeste); box-shadow: 0 0 0 3px rgba(26,178,232,0.12); }
   .form-group textarea { height: 90px; resize: vertical; }
   .btn-submit { width: 100%; padding: 15px; background: var(--celeste); color: var(--blanco); font-family: 'Barlow Semi Condensed', sans-serif; font-weight: 700; font-size: 0.95rem; border: none; border-radius: 6px; cursor: pointer; transition: all 0.25s; letter-spacing: 0.5px; text-transform: uppercase; margin-top: 6px; }
-  .btn-submit:hover { background: var(--azul); transform: translateY(-2px); box-shadow: 0 8px 24px rgba(0,51,102,0.25); }
+  .btn-submit:hover { background: var(--azul-medio); color: var(--blanco); transform: translateY(-2px); box-shadow: 0 8px 24px rgba(0,51,102,0.25); }
 
   /* FOOTER */
   footer { background: var(--negro); padding: 40px 5%; text-align: center; }
@@ -294,17 +280,20 @@
   .reveal { opacity: 0; transform: translateY(24px); transition: opacity 0.6s ease, transform 0.6s ease; }
   .reveal.visible { opacity: 1; transform: none; }
 
+  /* CONNECTOR BAR */
+  .eco-connector { display: flex; align-items: center; justify-content: center; margin-top: 48px; gap: 0; }
+  .eco-connector-line { height: 2px; background: linear-gradient(90deg, transparent, var(--celeste), transparent); flex: 1; }
+  .eco-connector-badge { background: var(--celeste); color: var(--blanco); font-family: 'Barlow Semi Condensed', sans-serif; font-weight: 700; font-size: 0.75rem; letter-spacing: 1px; text-transform: uppercase; padding: 10px 28px; border-radius: 3px; white-space: nowrap; }
+
   @media (max-width: 900px) {
     .hero-inner { grid-template-columns: 1fr; }
     .hero-stats { display: none; }
     .diag-grid { grid-template-columns: 1fr; }
-    .eco-grid { grid-template-columns: 1fr 1fr; }
-    .sol-content.active { grid-template-columns: 1fr; }
-    .sol-visual { display: none; }
-    .inter-grid { grid-template-columns: 1fr; }
+    .size-grid { grid-template-columns: 1fr 1fr; }
+    .mod-grid { grid-template-columns: 1fr; }
+    .ia-grid { grid-template-columns: 1fr; }
+    .usab-grid { grid-template-columns: 1fr 1fr; }
     .roi-grid { grid-template-columns: 1fr; }
-    .roadmap-steps { grid-template-columns: 1fr; }
-    .roadmap-steps::before { display: none; }
     .stats-grid { grid-template-columns: 1fr 1fr; }
     .contact-grid { grid-template-columns: 1fr; }
     .form-row { grid-template-columns: 1fr; }
@@ -317,15 +306,15 @@
 <!-- NAV -->
 <nav>
   <div class="nav-logo">
-    <span class="logo-jlg">JLG Logistic Group</span>
+    <span class="logo-jlg">JLG Logistic Group S.A.</span>
     <span class="logo-sep">×</span>
-    <span class="logo-xperts">Xperts Consulting</span>
+    <span class="logo-xperts">Xperts Consulting S.A.</span>
   </div>
   <ul>
     <li><a href="#diagnostico">Diagnóstico</a></li>
-    <li><a href="#soluciones">Soluciones</a></li>
-    <li><a href="#interconexion">Integración</a></li>
-    <li><a href="#roadmap">Roadmap</a></li>
+    <li><a href="#modulos">Módulos</a></li>
+    <li><a href="#ia">IA & Analytics</a></li>
+    <li><a href="#roi">Retorno</a></li>
     <li><a href="#contacto" class="nav-cta">Agendar reunión →</a></li>
   </ul>
 </nav>
@@ -335,18 +324,18 @@
   <div class="hero-inner">
     <div>
       <div class="hero-badge">Propuesta Exclusiva · 2026</div>
-      <h1>La plataforma que <em>mueve</em> la logística de JLG al siguiente nivel</h1>
-      <p class="hero-sub">Una propuesta diseñada para digitalizar y automatizar la operación completa de <strong>JLG Logistic Group</strong> — desde el depósito hasta el despacho aduanero — con el <strong>ecosistema TOTVS líder en LATAM</strong>, implementado por <strong>Xperts Consulting</strong>.</p>
+      <h1>El ERP que <em>JLG necesita</em> para liderar la logística del futuro</h1>
+      <p class="hero-sub">Una propuesta diseñada para reemplazar el sistema actual de <strong>JLG Logistic Group S.A.</strong> con el <strong>ERP Protheus de TOTVS</strong> — el sistema más robusto de Latinoamérica — implementado por <strong>Xperts Consulting</strong>, con foco en Comercio Exterior, Finanzas, Facturación, Stock y mucho más.</p>
       <div class="hero-btns">
-        <a href="#soluciones" class="btn-primary">Ver soluciones ↓</a>
+        <a href="#modulos" class="btn-primary">Ver módulos ↓</a>
         <a href="#contacto" class="btn-ghost">Agendar diagnóstico</a>
       </div>
     </div>
     <div class="hero-stats">
-      <div class="hero-stat-card"><div class="hsc-icon">🏭</div><div class="hsc-val">WMS</div><div class="hsc-label">TOTVS WMS: control total del depósito — recepción, picking, expedición e inventario</div></div>
-      <div class="hero-stat-card"><div class="hsc-icon">🔄</div><div class="hsc-val">Fluig</div><div class="hsc-label">Automatización de procesos logísticos Low Code</div></div>
-      <div class="hero-stat-card"><div class="hsc-icon">🌐</div><div class="hsc-val">Portal</div><div class="hsc-label">Portal de clientes B2B con trazabilidad 24/7 vía Fluig</div></div>
-      <div class="hero-stat-card"><div class="hsc-icon">📊</div><div class="hsc-val">BI</div><div class="hsc-label">Dashboards de operación logística en tiempo real</div></div>
+      <div class="hero-stat-card"><div class="hsc-icon">🏭</div><div class="hsc-val">96</div><div class="hsc-label">Módulos integrados en el ERP Protheus</div></div>
+      <div class="hero-stat-card"><div class="hsc-icon">🌎</div><div class="hsc-val">13</div><div class="hsc-label">Países con Protheus localizado</div></div>
+      <div class="hero-stat-card"><div class="hsc-icon">🏢</div><div class="hsc-val">~12k</div><div class="hsc-label">Grupos económicos que confían en Protheus</div></div>
+      <div class="hero-stat-card"><div class="hsc-icon">🤖</div><div class="hsc-val">IA</div><div class="hsc-label">Inteligencia Artificial integrada dentro del ERP</div></div>
     </div>
   </div>
   <div class="hero-scroll"><span>Scroll</span><span class="arr">↓</span></div>
@@ -358,238 +347,264 @@
     <div class="reveal">
       <div class="section-label">Diagnóstico</div>
       <h2 class="section-title">Los desafíos que <em>JLG puede resolver hoy</em></h2>
-      <p class="section-intro">Con 40 años de experiencia, 5 depósitos, 4 playas a cielo abierto y operaciones de importación y exportación en Zona Franca La Plata, JLG necesita tecnología a la altura de su escala y ambición.</p>
+      <p class="section-intro">Con más de 25 años de experiencia, 6 depósitos, 4 playas a cielo abierto y 13.800 m² en Zona Franca La Plata, JLG necesita tecnología a la altura de su escala y sus clientes como Honda, Patagonia Flooring y muchas otras grandes marcas.</p>
     </div>
     <div class="diag-grid reveal">
-      <div class="diag-card"><span class="diag-num">01</span><div class="diag-icon">📦</div><div class="diag-title">Gestión de inventario sin trazabilidad total</div><div class="diag-text">Con 13.800 m² de depósitos y múltiples clientes con mercaderías de distintas naturalezas, el control de stock en tiempo real y la trazabilidad de cada movimiento es crítica y costosa sin un ERP centralizado.</div><div class="diag-badge">⚠ Riesgo operativo</div></div>
-      <div class="diag-card"><span class="diag-num">02</span><div class="diag-icon">🛃</div><div class="diag-title">Documentación aduanera dispersa</div><div class="diag-text">Las operaciones de importación y exportación generan volumen masivo de documentos: DUAs, remitos, certificados y facturas comerciales. Gestionarlos en email o carpetas de red es ineficiente y riesgoso.</div><div class="diag-badge">⚠ Riesgo de compliance</div></div>
-      <div class="diag-card"><span class="diag-num">03</span><div class="diag-icon">🤝</div><div class="diag-title">Sin portal de clientes B2B</div><div class="diag-text">Clientes como Honda y grandes marcas que confían en JLG necesitan visibilidad en tiempo real del estado de sus cargas, documentos y operaciones — sin tener que llamar o escribir por WhatsApp.</div><div class="diag-badge">⚠ Experiencia mejorable</div></div>
-      <div class="diag-card"><span class="diag-num">04</span><div class="diag-icon">🔄</div><div class="diag-title">Procesos de aprobación manuales</div><div class="diag-text">Las requisiciones de insumos de depósito, contrataciones de transporte, autorizaciones de ingreso/egreso de mercadería y aprobaciones operativas se manejan sin flujos digitales estructurados.</div><div class="diag-badge">⚠ Demoras evitables</div></div>
-      <div class="diag-card"><span class="diag-num">05</span><div class="diag-icon">💰</div><div class="diag-title">Finanzas y facturación sin integración</div><div class="diag-text">La facturación a clientes, el control de cuentas a cobrar, el pago a proveedores de transporte y los costos operativos por depósito requieren visibilidad unificada para tomar decisiones de rentabilidad.</div><div class="diag-badge">⚠ Costo operativo</div></div>
-      <div class="diag-card"><span class="diag-num">06</span><div class="diag-icon">📊</div><div class="diag-title">Sin indicadores de operación en tiempo real</div><div class="diag-text">La dirección de JLG no cuenta con un dashboard centralizado que muestre ocupación de depósitos, operaciones en curso, rentabilidad por cliente y KPIs de productividad del equipo logístico.</div><div class="diag-badge">⚠ Decisiones sin datos</div></div>
+      <div class="diag-card"><span class="diag-num">01</span><div class="diag-icon">🖥️</div><div class="diag-title">ERP desactualizado sin soporte real</div><div class="diag-text">El sistema actual no cubre las necesidades operativas de una empresa con operaciones de COMEX, Zona Franca y clientes corporativos de primer nivel. La deuda tecnológica genera riesgos operativos y de compliance.</div><div class="diag-badge">⚠ Riesgo crítico</div></div>
+      <div class="diag-card"><span class="diag-num">02</span><div class="diag-icon">🛃</div><div class="diag-title">Comercio exterior sin trazabilidad digital</div><div class="diag-text">Las operaciones de importación y exportación en Zona Franca La Plata generan volumen masivo de documentos: DUAs, remitos, certificados y facturas comerciales que se gestionan en forma manual o dispersa.</div><div class="diag-badge">⚠ Riesgo de compliance</div></div>
+      <div class="diag-card"><span class="diag-num">03</span><div class="diag-icon">📦</div><div class="diag-title">Inventario y depósitos sin control centralizado</div><div class="diag-text">Con 13.800 m² y múltiples clientes, el control de stock en tiempo real y la trazabilidad de cada movimiento dentro del depósito son críticos — y hoy se hacen sin un sistema que los centralice.</div><div class="diag-badge">⚠ Riesgo operativo</div></div>
+      <div class="diag-card"><span class="diag-num">04</span><div class="diag-icon">💰</div><div class="diag-title">Finanzas y facturación desconectadas</div><div class="diag-text">La facturación de servicios logísticos, el control de cuentas a cobrar, los pagos a proveedores de transporte y los costos por depósito no tienen visibilidad unificada. Decisiones de rentabilidad sin datos confiables.</div><div class="diag-badge">⚠ Costo operativo</div></div>
+      <div class="diag-card"><span class="diag-num">05</span><div class="diag-icon">🔄</div><div class="diag-title">Compras y abastecimiento sin automatización</div><div class="diag-text">Las requisiciones de insumos, contrataciones de transporte y proveedores se manejan sin flujos digitales ni IA predictiva. Sin visibilidad de demanda ni alertas de reposición automáticas.</div><div class="diag-badge">⚠ Demoras evitables</div></div>
+      <div class="diag-card"><span class="diag-num">06</span><div class="diag-icon">📊</div><div class="diag-title">Sin indicadores ejecutivos en tiempo real</div><div class="diag-text">La dirección de JLG no tiene un dashboard centralizado con ocupación de depósitos, rentabilidad por cliente, productividad logística y flujo de caja proyectado. Las decisiones se toman con datos del día anterior o sin datos.</div><div class="diag-badge">⚠ Decisiones sin datos</div></div>
     </div>
   </div>
 </section>
 
-<!-- ECOSYSTEM -->
-<section id="ecosystem">
+<!-- PROTHEUS SIZE -->
+<section id="protheus-size">
   <div class="max-w text-center">
     <div class="reveal">
-      <div class="section-label" style="justify-content:center;color:var(--celeste-claro)"><span style="background:var(--celeste);width:28px;height:3px;display:block"></span>Propuesta TOTVS</div>
-      <h2 class="section-title" style="color:var(--blanco)">El ecosistema tecnológico más<br>grande de <em>Latinoamérica</em></h2>
-      <p class="section-intro" style="color:rgba(255,255,255,0.68);margin:0 auto">Cuatro módulos interconectados que transforman la operación de JLG Logistic Group — desde el picking fino hasta los reportes ejecutivos — en una plataforma unificada, inteligente y escalable.</p>
+      <div class="section-label" style="justify-content:center;color:var(--celeste-claro)"><span style="background:var(--celeste);width:28px;height:3px;display:block"></span>La solución elegida</div>
+      <h2 class="section-title" style="color:var(--blanco)">Protheus 12.1.2410 — El ERP más<br><em>robusto y flexible</em> de LATAM</h2>
+      <p class="section-intro" style="color:rgba(255,255,255,0.65);margin:0 auto">La versión más avanzada del ERP Protheus de TOTVS, con Inteligencia Artificial integrada, 96 módulos, 9.9 millones de líneas de código y localización completa para Argentina y 12 países más.</p>
     </div>
-    <div class="eco-grid reveal">
-      <div class="eco-card"><div class="eco-icon">🏭</div><div class="eco-title">ERP + WMS TOTVS</div><div class="eco-desc">WMS integrado al ERP: recepción, direccionamiento, picking, expedición e inventario — todo en un solo sistema conectado.</div></div>
-      <div class="eco-card"><div class="eco-icon">🔄</div><div class="eco-title">Fluig BPM</div><div class="eco-desc">Automatización de procesos logísticos, portal de clientes, gestión documental y aprobaciones desde el celular.</div></div>
-      <div class="eco-card"><div class="eco-icon">🌐</div><div class="eco-title">Portal Clientes Fluig</div><div class="eco-desc">Portal B2B 24/7 donde Honda y las grandes cuentas de JLG siguen sus cargas, documentos y operaciones en tiempo real.</div></div>
-      <div class="eco-card"><div class="eco-icon">📊</div><div class="eco-title">BI Analytics</div><div class="eco-desc">Dashboard de ocupación de depósitos, KPIs logísticos y rentabilidad por cliente en tiempo real.</div></div>
+    <div class="size-grid reveal">
+      <div class="size-card"><div class="size-val">96</div><div class="size-label">Módulos disponibles — Configurador, BackOffice y Segmentos industriales</div></div>
+      <div class="size-card"><div class="size-val">~12k</div><div class="size-label">Grupos económicos que operan con Protheus en LATAM</div></div>
+      <div class="size-card"><div class="size-val">9.9M</div><div class="size-label">Líneas de código — 25.148 programas robustos y probados</div></div>
+      <div class="size-card"><div class="size-val">13</div><div class="size-label">Países localizados: Brasil + 11 países en América + Rusia</div></div>
+      <div class="size-card"><div class="size-val">610</div><div class="size-label">Desarrolladores activos en el último release — 60+ equipos</div></div>
+      <div class="size-card"><div class="size-val">IA</div><div class="size-label">Inteligencia Artificial predictiva y generativa integrada nativamente</div></div>
     </div>
     <div class="eco-connector reveal">
       <div class="eco-connector-line"></div>
-      <div class="eco-connector-badge">⚡ Todo 100% interconectado en tiempo real</div>
+      <div class="eco-connector-badge">⚡ Release 12.1.2410 — Un salto de innovación 2024</div>
       <div class="eco-connector-line"></div>
     </div>
   </div>
 </section>
 
-<!-- SOLUCIONES -->
-<section id="soluciones">
+<!-- MÓDULOS PARA JLG -->
+<section id="modulos">
   <div class="max-w">
     <div class="reveal">
-      <div class="section-label">Propuesta específica para JLG</div>
-      <h2 class="section-title">Cómo TOTVS transforma<br>la operación de <em>JLG</em></h2>
-      <p class="section-intro">Cuatro soluciones diseñadas para la realidad de un operador logístico con Zona Franca, comercio exterior y clientes corporativos de primer nivel.</p>
+      <div class="section-label">Módulos propuestos para JLG</div>
+      <h2 class="section-title">El ERP Protheus configurado<br>para la realidad de <em>JLG</em></h2>
+      <p class="section-intro">Seis módulos estratégicos para digitalizar la operación completa de JLG — desde el depósito hasta el despacho aduanero — con integración nativa entre finanzas, stock, comercio exterior y ventas.</p>
     </div>
-    <div class="sol-tab-nav reveal">
-      <button class="sol-tab active" onclick="showTab('erp')">🏭 ERP + WMS TOTVS</button>
-      <button class="sol-tab" onclick="showTab('fluig')">🔄 Fluig BPM</button>
-      <button class="sol-tab" onclick="showTab('portal')">🌐 Portal Clientes</button>
-      <button class="sol-tab" onclick="showTab('bi')">📊 BI Analytics</button>
+    <div class="mod-grid reveal">
+
+      <!-- COMEX -->
+      <div class="mod-card">
+        <div class="mod-badge">🛃 Módulo 1</div>
+        <div class="mod-icon">🌐</div>
+        <div class="mod-title">Comercio Exterior (COMEX)</div>
+        <div class="mod-desc">El módulo más estratégico para JLG. Gestión digital de importaciones y exportaciones en Zona Franca La Plata, con trazabilidad documental completa y cumplimiento aduanero automatizado.</div>
+        <div class="mod-features">
+          <div class="mod-feature">Registro y seguimiento de DUAs, BOL, permisos de embarque y documentos aduaneros</div>
+          <div class="mod-feature">Control de beneficios impositivos de Zona Franca La Plata integrado al ERP</div>
+          <div class="mod-feature">Trazabilidad de mercadería desde recepción hasta despacho final</div>
+          <div class="mod-feature">Integración con AFIP, ARCA y entidades aduaneras argentinas</div>
+          <div class="mod-feature">Gestión de licencias de importación y cuotas de exportación</div>
+          <div class="mod-feature">Dashboard de operaciones COMEX en tiempo real por cliente</div>
+        </div>
+      </div>
+
+      <!-- CONTABILIDAD -->
+      <div class="mod-card">
+        <div class="mod-badge">📒 Módulo 2</div>
+        <div class="mod-icon">📊</div>
+        <div class="mod-title">Contabilidad Gerencial</div>
+        <div class="mod-desc">Cierre contable con Inteligencia Artificial. Conciliación automática, monitor de saldos online y backoffice financiero integrado — sin esperar el cierre de mes para tomar decisiones.</div>
+        <div class="mod-features">
+          <div class="mod-feature">Nuevo Cierre Contable con IA — recomendaciones para conciliación rápida y sencilla</div>
+          <div class="mod-feature">Monitor de Saldos Online en tiempo real por sucursal y filial</div>
+          <div class="mod-feature">Conciliador BackOffice con control de acceso por usuario</div>
+          <div class="mod-feature">Conciliación bancaria automática (importación de extractos vía API)</div>
+          <div class="mod-feature">Gestión de Activo Fijo con agrupador patrimonial personalizado</div>
+          <div class="mod-feature">Reportes IFRS y PCGA con Smart View — 287 vistas estándar disponibles</div>
+        </div>
+      </div>
+
+      <!-- FINANCIERO -->
+      <div class="mod-card">
+        <div class="mod-badge">💵 Módulo 3</div>
+        <div class="mod-icon">💰</div>
+        <div class="mod-title">Financiero (NGF)</div>
+        <div class="mod-desc">El Nuevo Gestor Financiero (NGF) de Protheus centraliza toda la operación financiera de JLG — cuentas a cobrar, cuentas a pagar, flujo de caja con IA predictiva y portal del cliente integrado.</div>
+        <div class="mod-features">
+          <div class="mod-feature">Flujo de Caja con IA — proyección semanal y mensual de entradas/salidas</div>
+          <div class="mod-feature">Alertas automáticas de saldo insuficiente o disponibilidad extra de caja</div>
+          <div class="mod-feature">Pantalla unificada de cuentas a pagar y a cobrar con simulación</div>
+          <div class="mod-feature">Portal del Cliente: dashboard de títulos abiertos, facturas y vencimientos</div>
+          <div class="mod-feature">Conciliación bancaria automática y manual con integración API bancaria</div>
+          <div class="mod-feature">Aprobación de pagos desde el celular — My Protheus App (iOS + Android)</div>
+        </div>
+      </div>
+
+      <!-- FACTURACION -->
+      <div class="mod-card">
+        <div class="mod-badge">🧾 Módulo 4</div>
+        <div class="mod-icon">🧾</div>
+        <div class="mod-title">Facturación & Portal de Ventas</div>
+        <div class="mod-desc">Facturación de servicios logísticos — almacenaje, handling, picking, etiquetado y COMEX — integrada al ERP con Portal de Ventas para el equipo comercial de JLG, accesible desde cualquier dispositivo.</div>
+        <div class="mod-features">
+          <div class="mod-feature">Facturación por tipo de servicio logístico: almacenaje, picking, etiquetado, cross-docking</div>
+          <div class="mod-feature">Portal de Ventas — metas, historial de clientes, presupuestos y pedidos online</div>
+          <div class="mod-feature">Potencial de Ventas con IA — oportunidades basadas en historial y perfil del cliente</div>
+          <div class="mod-feature">Emisión de notas fiscales y facturas con integración AFIP / ARCA</div>
+          <div class="mod-feature">Simulador de documento fiscal con detalle de impuestos antes de emitir</div>
+          <div class="mod-feature">Registro de clientes, prospectos y contactos con vista de crédito y riesgo</div>
+        </div>
+      </div>
+
+      <!-- STOCK -->
+      <div class="mod-card">
+        <div class="mod-badge">📦 Módulo 5</div>
+        <div class="mod-icon">🏭</div>
+        <div class="mod-title">Stock & Costos</div>
+        <div class="mod-desc">Control de inventario integrado para los 13.800 m² de depósitos de JLG — con trazabilidad por posición, seguimiento de costos en tiempo real y dashboard de ocupación por cliente y tipo de mercadería.</div>
+        <div class="mod-features">
+          <div class="mod-feature">Inventario en tiempo real por posición de rack, pallet y bulto — multiclientestock</div>
+          <div class="mod-feature">Jornada de Cierre de Costos sin concurrencia — cálculo preciso y sin errores</div>
+          <div class="mod-feature">Seguimiento de Costos con movimiento detallado y cards de resumen ejecutivo</div>
+          <div class="mod-feature">Detalles del Costo de Producción por tipo de servicio logístico</div>
+          <div class="mod-feature">Exportación de datos a PDF, Excel y Smart View con tabla dinámica</div>
+          <div class="mod-feature">Stock Agotado con IA — alertas de reposición automáticas para insumos de depósito</div>
+        </div>
+      </div>
+
+      <!-- COMPRAS -->
+      <div class="mod-card">
+        <div class="mod-badge">🛒 Módulo 6</div>
+        <div class="mod-icon">🛒</div>
+        <div class="mod-title">Compras & Abastecimiento</div>
+        <div class="mod-desc">Gestión integral de compras y proveedores — desde la requisición hasta la aprobación y la orden de compra — con IA para predicción de demanda de hasta 90 días y cotizaciones digitales.</div>
+        <div class="mod-features">
+          <div class="mod-feature">Solicitud de Compras con IA — demandas de reposición con precisión de hasta 90 días</div>
+          <div class="mod-feature">Cotizaciones digitales con análisis, cálculo de precio y comparación de proveedores</div>
+          <div class="mod-feature">Migrador de Cotizaciones — importación de datos del sistema antiguo sin pérdida</div>
+          <div class="mod-feature">Nuevo Control de Aprobaciones por valor o entidad contable — más seguridad</div>
+          <div class="mod-feature">Aprobación de órdenes de compra desde el celular (My Protheus App)</div>
+          <div class="mod-feature">Portal de proveedores de transporte — cotización y contratación digital de fletes</div>
+        </div>
+      </div>
+
+
+      <!-- WMS -->
+      <div class="mod-card">
+        <div class="mod-badge">🏭 Módulo 7</div>
+        <div class="mod-icon">📡</div>
+        <div class="mod-title">WMS — Gestión de Almacenes</div>
+        <div class="mod-desc">TOTVS WMS (SIGAWMS) integrado nativamente al ERP Protheus — el corazón operativo de los 13.800 m² de JLG. Control total de cada movimiento dentro del depósito: desde la recepción con coletores RF hasta la expedición, sin papel y sin errores.</div>
+        <div class="mod-features">
+          <div class="mod-feature">Recepción inteligente con coletores RF — conferencia ciega y captura automática de nota fiscal</div>
+          <div class="mod-feature">Direccionamiento automático: posición óptima por tipo de mercadería, cliente y estructura del depósito</div>
+          <div class="mod-feature">Picking optimizado por mejor ruta — soporta picking fino y etiquetado por cliente (Honda, Patagonia Flooring)</div>
+          <div class="mod-feature">Expedición y control de carga por volumen y documento fiscal — cero diferencias entre separado y embarcado</div>
+          <div class="mod-feature">Cross-docking: mercadería de recepción directa a expedición sin almacenaje intermedio</div>
+          <div class="mod-feature">Inventarios cíclicos y generales con coletores — validación por operador y endereçamiento dinámico</div>
+        </div>
+      </div>
+
     </div>
 
-    <!-- ERP -->
-    <div id="tab-erp" class="sol-content active">
-      <div class="sol-info">
-        <div class="sol-num">01</div>
-        <div class="sol-title">ERP + WMS TOTVS</div>
-        <div class="sol-subtitle">Gestión total del depósito — de la recepción a la expedición</div>
-        <div class="sol-desc">TOTVS WMS (SIGAWMS) es el sistema de gestión de almacenes integrado nativamente al ERP Protheus. Para JLG, es el corazón de la operación: controla cada movimiento dentro de los 13.800 m² de depósitos — desde que la mercadería entra hasta que sale despachada — con coletores de datos, trazabilidad por posición y expedición inteligente. Todo conectado al backoffice financiero del ERP en tiempo real.</div>
-        <div class="sol-relevance"><strong>🎯 Por qué TOTVS WMS para JLG</strong><p>JLG opera 5 depósitos, 4 playas a cielo abierto y 13.800 m² con mercaderías de múltiples clientes — Honda, Patagonia Flooring y muchos más. El TOTVS WMS permite gestionar cada posición de rack, cada pallet y cada bulto de forma individual: saber exactamente dónde está, de quién es, cuándo entró y cuándo debe salir. Con coletores de datos en el piso del depósito, los operadores trabajan sin papel y sin error — y la dirección ve todo en tiempo real desde el dashboard.</p></div>
-        <div class="sol-features">
-          <div class="sol-feature"><strong>Recepción inteligente:</strong> ingreso de mercadería con coletor de datos, conferencia ciega y captura automática de nota fiscal vía EDI</div>
-          <div class="sol-feature"><strong>Direccionamiento automático:</strong> el WMS asigna la posición óptima de almacenaje según tipo de mercadería, cliente y estructura del depósito</div>
-          <div class="sol-feature"><strong>Picking optimizado:</strong> algoritmos de mejor ruta de separación para reducir tiempos y errores — soporta picking fino y etiquetado por cliente</div>
-          <div class="sol-feature"><strong>Expedición y embarque:</strong> control de carga por volumen y documento fiscal — el sistema confronta lo separado con lo embarcado para cero diferencias</div>
-          <div class="sol-feature"><strong>Inventario ágil:</strong> inventarios cíclicos y generales con coletores — atribución dinámica de endereços y validación por operador</div>
-          <div class="sol-feature"><strong>Cross-docking:</strong> gestión de mercadería que pasa directo de recepción a expedición sin almacenaje intermedio</div>
-          <div class="sol-feature"><strong>Facturación de servicios logísticos:</strong> almacenaje, handling, picking, etiquetado y servicios personalizados por depositante — integrado al ERP</div>
-          <div class="sol-feature"><strong>Control financiero integrado:</strong> costos por depósito, facturación a clientes, cuentas a pagar a transportistas y conciliación con AFIP</div>
-        </div>
-      </div>
-      <div class="sol-visual">
-        <div class="sol-visual-card">
-          <div class="svc-label">TOTVS WMS + ERP Protheus</div>
-          <div class="svc-title">Control total del depósito de punta a punta</div>
-          <div class="svc-stats">
-            <div class="svc-stat"><div class="val">100%</div><div class="lbl">Integrado al ERP Protheus</div></div>
-            <div class="svc-stat"><div class="val">0</div><div class="lbl">Papel en el piso del depósito</div></div>
-            <div class="svc-stat"><div class="val">RT</div><div class="lbl">Trazabilidad en tiempo real por posición</div></div>
-            <div class="svc-stat"><div class="val">📱</div><div class="lbl">Coletores de datos móviles integrados</div></div>
-          </div>
-          <div class="svc-tags">
-            <span class="svc-tag">WMS SaaS</span>
-            <span class="svc-tag">Coletores RF</span>
-            <span class="svc-tag">Cross-docking</span>
-            <span class="svc-tag">AFIP / COMEX</span>
-          </div>
-        </div>
-      </div>
+    <div class="eco-connector reveal" style="margin-top:40px;">
+      <div class="eco-connector-line" style="background:linear-gradient(90deg, transparent, var(--azul), transparent)"></div>
+      <div class="eco-connector-badge" style="background:var(--azul);color:var(--blanco)">⚡ Todos los módulos integrados nativamente en un solo sistema</div>
+      <div class="eco-connector-line" style="background:linear-gradient(90deg, transparent, var(--azul), transparent)"></div>
     </div>
+  </div>
+</section>
 
-    <!-- FLUIG -->
-    <div id="tab-fluig" class="sol-content">
-      <div class="sol-info">
-        <div class="sol-num">02</div>
-        <div class="sol-title">TOTVS Fluig</div>
-        <div class="sol-subtitle">Automatización & portales logísticos</div>
-        <div class="sol-desc">El software Low Code #1 de Brasil con IA generativa (Voyager 2.0). Para JLG, Fluig digitaliza los flujos de trabajo logísticos — desde el ingreso de mercadería hasta el despacho — y construye el portal de clientes donde Honda y otras cuentas ven sus cargas en tiempo real.</div>
-        <div class="sol-relevance"><strong>🎯 Por qué para JLG</strong><p>Cada operación de JLG involucra múltiples pasos: ingreso de mercadería, control de calidad, posicionamiento en depósito, preparación de pedido, etiquetado, carga y despacho aduanero. Con Fluig, cada uno de esos pasos es un flujo digital trazable, con alertas automáticas, aprobaciones desde el celular y un portal donde el cliente ve el estado de su carga sin llamar.</p></div>
-        <div class="sol-features">
-          <div class="sol-feature">Portal de clientes: estado de carga, documentos y trazabilidad en tiempo real</div>
-          <div class="sol-feature">Flujo digital de ingreso de mercadería: recepción, control y posicionamiento</div>
-          <div class="sol-feature">Gestión de órdenes de picking y despacho con confirmación móvil</div>
-          <div class="sol-feature">Flujo de aprobación de órdenes de transporte y contratación de fletes</div>
-          <div class="sol-feature">Gestión documental: DUAs, remitos, certificados y facturas comerciales</div>
-          <div class="sol-feature">Aprobaciones desde el celular (My Fluig): cualquier autorización en 30 segundos</div>
-          <div class="sol-feature">Integración con WhatsApp para notificaciones automáticas a clientes</div>
-          <div class="sol-feature">IA generativa: crear nuevos flujos logísticos desde un prompt, sin programadores</div>
-        </div>
-      </div>
-      <div class="sol-visual">
-        <div class="sol-visual-card">
-          <div class="svc-label">TOTVS Fluig Voyager 2.0</div>
-          <div class="svc-title">Low Code #1 de Brasil con IA</div>
-          <div class="svc-stats">
-            <div class="svc-stat"><div class="val">∞</div><div class="lbl">Procesos logísticos digitalizables</div></div>
-            <div class="svc-stat"><div class="val">0</div><div class="lbl">Programadores necesarios</div></div>
-            <div class="svc-stat"><div class="val">30"</div><div class="lbl">Tiempo de aprobación móvil</div></div>
-            <div class="svc-stat"><div class="val">24/7</div><div class="lbl">Portal cliente disponible</div></div>
-          </div>
-          <div class="svc-tags">
-            <span class="svc-tag">IA Generativa</span>
-            <span class="svc-tag">WhatsApp API</span>
-            <span class="svc-tag">My Fluig App</span>
-            <span class="svc-tag">Portal Cliente</span>
-          </div>
-        </div>
-      </div>
+<!-- IA & ANALYTICS -->
+<section id="ia">
+  <div class="max-w">
+    <div class="reveal">
+      <div class="section-label">Inteligencia Artificial integrada</div>
+      <h2 class="section-title">Protheus Insights — <em>IA dentro del ERP</em></h2>
+      <p class="section-intro">La versión 12.1.2410 incorpora Inteligencia Artificial predictiva y generativa directamente en el ERP — sin módulos externos, sin integraciones complicadas — para resolver los dolores reales de JLG en el día a día.</p>
     </div>
-
-    <!-- PORTAL CLIENTES -->
-    <div id="tab-portal" class="sol-content">
-      <div class="sol-info">
-        <div class="sol-num">03</div>
-        <div class="sol-title">Portal de Clientes</div>
-        <div class="sol-subtitle">Autogestión B2B vía Fluig</div>
-        <div class="sol-desc">Con Fluig, JLG construye un portal B2B donde cada cliente corporativo — Honda, Patagonia Flooring y todas las grandes cuentas — accede 24/7 al estado de sus cargas, documentos aduaneros, remitos y facturas sin necesidad de llamar o escribir por WhatsApp.</div>
-        <div class="sol-relevance"><strong>🎯 Por qué para JLG</strong><p>Hoy los clientes de JLG llaman o mandan un WhatsApp para saber si su mercadería está lista, si el despacho aduanero avanzó o si el remito ya está disponible. Con el portal Fluig, cada cliente entra con su usuario y ve en tiempo real todo lo que necesita — con datos que vienen directamente del ERP Protheus, sin intervención manual del equipo de JLG.</p></div>
-        <div class="sol-features">
-          <div class="sol-feature">Estado de carga en tiempo real: ingresada, en preparación, despachada</div>
-          <div class="sol-feature">Descarga de documentos: remitos, facturas, DUAs y certificados</div>
-          <div class="sol-feature">Historial completo de operaciones por cliente y por tipo de servicio</div>
-          <div class="sol-feature">Notificaciones automáticas por WhatsApp cuando la carga avanza de estado</div>
-          <div class="sol-feature">Aprobación digital de artes, etiquetas y especificaciones de picking</div>
-          <div class="sol-feature">Acceso desde celular, tablet o PC — sin instalación, 100% web</div>
-          <div class="sol-feature">Usuarios y permisos por cliente: cada cuenta ve solo su información</div>
-          <div class="sol-feature">Integración directa con ERP: datos siempre actualizados, sin carga manual</div>
-        </div>
-      </div>
-      <div class="sol-visual">
-        <div class="sol-visual-card">
-          <div class="svc-label">Fluig — Portal B2B JLG</div>
-          <div class="svc-title">Sus clientes conectados 24/7</div>
-          <div class="svc-stats">
-            <div class="svc-stat"><div class="val">24/7</div><div class="lbl">Disponibilidad del portal</div></div>
-            <div class="svc-stat"><div class="val">0</div><div class="lbl">Llamados para saber el estado</div></div>
-            <div class="svc-stat"><div class="val">100%</div><div class="lbl">Datos del ERP en tiempo real</div></div>
-            <div class="svc-stat"><div class="val">📱</div><div class="lbl">Acceso desde cualquier dispositivo</div></div>
-          </div>
-          <div class="svc-tags">
-            <span class="svc-tag">Portal B2B</span>
-            <span class="svc-tag">WhatsApp Alerts</span>
-            <span class="svc-tag">Sin instalación</span>
-            <span class="svc-tag">Multi-cliente</span>
+    <div class="ia-grid reveal">
+      <div class="ia-cards">
+        <div class="ia-card">
+          <div class="ia-icon">🤖</div>
+          <div>
+            <div class="ia-title">Conciliador Contable con IA</div>
+            <div class="ia-desc">Recomendaciones inteligentes para cerrar el mes contable rápido y sin errores — sin intervención manual del equipo de finanzas de JLG.</div>
           </div>
         </div>
-      </div>
-    </div>
-
-    <!-- BI -->
-    <div id="tab-bi" class="sol-content">
-      <div class="sol-info">
-        <div class="sol-num">04</div>
-        <div class="sol-title">TOTVS Analytics BI</div>
-        <div class="sol-subtitle">Inteligencia operativa en tiempo real</div>
-        <div class="sol-desc">La plataforma de BI de TOTVS conecta datos del ERP y Fluig en dashboards interactivos. Para JLG: ocupación de depósitos, throughput diario, rentabilidad por cliente y KPIs logísticos — todos en una pantalla, actualizados en tiempo real, sin esperar el cierre de mes.</div>
-        <div class="sol-relevance"><strong>🎯 Por qué para JLG</strong><p>¿Qué porcentaje de los 13.800 m² está ocupado hoy? ¿Qué cliente genera más rentabilidad por metro cuadrado? ¿Cuántas operaciones de picking se procesaron esta semana? ¿Qué depósito tiene mayor movimiento? Con TOTVS BI, la dirección de JLG responde estas preguntas en segundos desde un dashboard ejecutivo — sin planillas Excel ni reportes manuales.</p></div>
-        <div class="sol-features">
-          <div class="sol-feature">Dashboard de ocupación de depósitos en tiempo real: m² disponibles vs. ocupados</div>
-          <div class="sol-feature">KPIs de productividad: operaciones de picking, etiquetado y despacho por turno</div>
-          <div class="sol-feature">Rentabilidad por cliente: ingresos, costos operativos y margen por cuenta</div>
-          <div class="sol-feature">Análisis de operaciones COMEX: importaciones y exportaciones por período</div>
-          <div class="sol-feature">Dashboard financiero: facturación, cobranza y flujo de caja proyectado</div>
-          <div class="sol-feature">Machine Learning para proyección de demanda y ocupación futura</div>
-          <div class="sol-feature">Más de 40 conectores nativos para integrar fuentes externas</div>
-          <div class="sol-feature">Alertas automáticas cuando un KPI operativo cae fuera del rango esperado</div>
+        <div class="ia-card">
+          <div class="ia-icon">💸</div>
+          <div>
+            <div class="ia-title">Flujo de Caja predictivo</div>
+            <div class="ia-desc">Proyección de entradas y salidas semanales y mensuales con precisión porcentual — alertas automáticas cuando el saldo se vuelve crítico.</div>
+          </div>
+        </div>
+        <div class="ia-card">
+          <div class="ia-icon">🛒</div>
+          <div>
+            <div class="ia-title">Demanda de Compras inteligente</div>
+            <div class="ia-desc">IA predice las necesidades de reposición de insumos con hasta 90 días de anticipación, generando solicitudes automáticas de compra.</div>
+          </div>
+        </div>
+        <div class="ia-card">
+          <div class="ia-icon">📦</div>
+          <div>
+            <div class="ia-title">Stock Agotado — alertas proactivas</div>
+            <div class="ia-desc">Identifica productos y materiales en riesgo de desabastecimiento antes de que impacten la operación logística de JLG.</div>
+          </div>
+        </div>
+        <div class="ia-card">
+          <div class="ia-icon">🎯</div>
+          <div>
+            <div class="ia-title">Potencial de Ventas — nuevas oportunidades</div>
+            <div class="ia-desc">Analiza historial de clientes y perfil de servicios para identificar oportunidades de venta cruzada y generación automática de presupuestos.</div>
+          </div>
         </div>
       </div>
-      <div class="sol-visual">
-        <div class="sol-visual-card">
-          <div class="svc-label">TOTVS Analytics BI</div>
-          <div class="svc-title">Operación logística inteligente</div>
-          <div class="svc-stats">
-            <div class="svc-stat"><div class="val">+5.7k</div><div class="lbl">Usuarios activos en LATAM</div></div>
-            <div class="svc-stat"><div class="val">+40</div><div class="lbl">Conectores nativos</div></div>
-            <div class="svc-stat"><div class="val">100%</div><div class="lbl">Cloud y escalable</div></div>
-            <div class="svc-stat"><div class="val">ML</div><div class="lbl">Machine Learning predictivo</div></div>
-          </div>
-          <div class="svc-tags">
-            <span class="svc-tag">Tiempo Real</span>
-            <span class="svc-tag">Machine Learning</span>
-            <span class="svc-tag">ISO 27001</span>
-            <span class="svc-tag">Big Data</span>
-          </div>
+      <div class="ia-visual">
+        <div class="ia-visual-label">Protheus Insights — IA Central</div>
+        <div class="ia-visual-title">IA que resuelve el dolor real del día a día de JLG</div>
+        <div class="ia-stats">
+          <div class="ia-stat"><div class="val">🧠</div><div class="lbl">IA Predictiva: patrones y comportamientos futuros</div></div>
+          <div class="ia-stat"><div class="val">✨</div><div class="lbl">IA Generativa: contenido desde conocimiento del ERP</div></div>
+          <div class="ia-stat"><div class="val">5</div><div class="lbl">Módulos con Insights de IA integrados</div></div>
+          <div class="ia-stat"><div class="val">RT</div><div class="lbl">Alertas y recomendaciones en tiempo real</div></div>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- INTERCONEXION -->
-<section id="interconexion">
-  <div class="max-w">
+<!-- USABILIDAD -->
+<section id="usabilidad">
+  <div class="max-w text-center">
     <div class="reveal">
-      <div class="section-label">Ecosistema integrado</div>
-      <h2 class="section-title">Todo conectado.<br><em>Una sola plataforma.</em></h2>
-      <p class="section-intro">La ventaja real de TOTVS no está en cada producto por separado: está en su interconexión nativa. ERP, Fluig, Portal de Clientes y BI comparten datos en tiempo real, eliminando silos y multiplicando el valor de cada módulo.</p>
+      <div class="section-label" style="justify-content:center;color:var(--celeste-claro)"><span style="background:var(--celeste);width:28px;height:3px;display:block"></span>Experiencia de uso</div>
+      <h2 class="section-title" style="color:var(--blanco)">Protheus 12.1.2410 — Más simple,<br>más <em>inteligente</em>, más ágil</h2>
+      <p class="section-intro" style="color:rgba(255,255,255,0.65);margin:0 auto">El nuevo release de Protheus está diseñado para que el equipo de JLG trabaje mejor — no para que aprenda un sistema difícil. Cero instalación, Dark Mode, Smart View y aprobaciones desde el celular.</p>
     </div>
-    <div class="inter-grid reveal">
-      <div class="inter-diagram">
-        <div class="inter-center"><div class="ic-icon">⚡</div>TOTVS<br>Platform</div>
-        <div class="inter-arrow">↕</div>
-        <div class="inter-nodes">
-          <div class="inter-node"><div class="in-icon">🏭</div><div><div class="in-title">ERP + WMS TOTVS</div><div class="in-sub">Depósito & finanzas</div></div></div>
-          <div class="inter-node"><div class="in-icon">🔄</div><div><div class="in-title">Fluig BPM</div><div class="in-sub">Procesos & portales</div></div></div>
-          <div class="inter-node"><div class="in-icon">🌐</div><div><div class="in-title">Portal Clientes</div><div class="in-sub">Autogestión B2B Fluig</div></div></div>
-          <div class="inter-node"><div class="in-icon">📊</div><div><div class="in-title">BI Analytics</div><div class="in-sub">KPIs logísticos</div></div></div>
-        </div>
+    <div class="usab-grid reveal">
+      <div class="usab-card">
+        <div class="usab-icon">🌙</div>
+        <div class="usab-title">Dark Mode</div>
+        <div class="usab-desc">Reduce fatiga visual, aumenta el enfoque y hace que la información sea más fácil de entender para los equipos que trabajan muchas horas frente a pantalla.</div>
       </div>
-      <div class="inter-list">
-        <div class="inter-item"><div class="inter-item-icon">🔗</div><div><div class="it-title">WMS → Portal Fluig: estado de carga en tiempo real</div><div class="it-desc">Cuando el operador registra en el TOTVS WMS que la mercadería fue recibida, almacenada o despachada, el portal de clientes Fluig se actualiza automáticamente. Honda sabe que su carga está lista antes de que alguien llame.</div></div></div>
-        <div class="inter-item"><div class="inter-item-icon">🔗</div><div><div class="it-title">Fluig → ERP: cada despacho genera su movimiento contable</div><div class="it-desc">Cuando el operador confirma en Fluig que una carga salió del depósito, el ERP registra automáticamente el servicio prestado, la factura y el movimiento de inventario.</div></div></div>
-        <div class="inter-item"><div class="inter-item-icon">🔗</div><div><div class="it-title">BI → ERP + Fluig: dashboard operativo unificado</div><div class="it-desc">La dirección ve en una sola pantalla: ocupación de depósitos (ERP), estado de cada operación logística (Fluig) y KPIs de productividad del equipo — todo actualizado en tiempo real.</div></div></div>
-        <div class="inter-item"><div class="inter-item-icon">🔗</div><div><div class="it-title">Portal cliente (Fluig) + datos ERP: autogestión real</div><div class="it-desc">Los clientes de JLG entran al portal y ven el estado de su carga, sus documentos, su facturación y su historial de operaciones — con datos que vienen directamente del ERP.</div></div></div>
+      <div class="usab-card">
+        <div class="usab-icon">📱</div>
+        <div class="usab-title">My Protheus App</div>
+        <div class="usab-desc">Aprobaciones, consultas y gestión desde el celular. Login por biometría y FaceID. Disponible en Apple Store y Google Play. Sin papel, sin demoras.</div>
+      </div>
+      <div class="usab-card">
+        <div class="usab-icon">🔍</div>
+        <div class="usab-title">Smart View</div>
+        <div class="usab-desc">287 vistas de datos estándar accesibles desde el menú del ERP. Informes, tablas dinámicas y vistas personalizables — sin programadores, sin esperar al área de IT.</div>
+      </div>
+      <div class="usab-card">
+        <div class="usab-icon">⚡</div>
+        <div class="usab-title">Cero Instalación</div>
+        <div class="usab-desc">SmartClient WebApp — ERP 100% HTML. Sin instalación en cada PC. Funciona en Windows, Linux y macOS. Optimizado incluso en redes de baja calidad.</div>
       </div>
     </div>
   </div>
@@ -599,9 +614,9 @@
 <section id="stats">
   <div class="stats-grid">
     <div class="stat-item"><div class="stat-val">+30%</div><div class="stat-desc">Market share ERP en Latinoamérica</div></div>
-    <div class="stat-item"><div class="stat-val">13</div><div class="stat-desc">Países con Protheus localizado</div></div>
+    <div class="stat-item"><div class="stat-val">96</div><div class="stat-desc">Módulos integrados en una sola plataforma</div></div>
     <div class="stat-item"><div class="stat-val">40+</div><div class="stat-desc">Años de TOTVS en el mercado</div></div>
-    <div class="stat-item"><div class="stat-val">+12k</div><div class="stat-desc">Grupos económicos clientes globales</div></div>
+    <div class="stat-item"><div class="stat-val">~12k</div><div class="stat-desc">Grupos económicos clientes globales</div></div>
   </div>
 </section>
 
@@ -611,67 +626,15 @@
     <div class="reveal text-center">
       <div class="section-label" style="justify-content:center">Lo que gana JLG</div>
       <h2 class="section-title">Retorno concreto<br>desde el <em>primer mes</em></h2>
-      <p class="section-intro">Con TOTVS, obtenés retorno medible. No es tecnología por la tecnología — es capacidad operativa que se traduce en eficiencia, menores costos y mejores decisiones.</p>
+      <p class="section-intro">Con ERP Protheus, JLG no compra software — compra capacidad operativa real que se traduce en eficiencia, control y mejores decisiones para crecer.</p>
     </div>
     <div class="roi-grid reveal">
-      <div class="roi-card"><div class="roi-num">100<span class="roi-unit">%</span></div><div class="roi-title">Trazabilidad WMS de cada carga</div><div class="roi-desc">El TOTVS WMS registra cada movimiento — recepción, posicionamiento, picking, expedición — por posición de rack y por cliente. Cero pérdida de mercadería, auditoría total y visibilidad en tiempo real para Honda y todas las cuentas de JLG.</div></div>
-      <div class="roi-card"><div class="roi-num">−60<span class="roi-unit">%</span></div><div class="roi-title">Reducción de trabajo administrativo</div><div class="roi-desc">Facturación automática, gestión documental centralizada y flujos de aprobación digitales eliminan el trabajo manual del equipo administrativo de JLG, liberando tiempo para el negocio.</div></div>
-      <div class="roi-card"><div class="roi-num">24/7</div><div class="roi-title">Portal de clientes disponible</div><div class="roi-desc">Honda y las otras grandes cuentas de JLG pueden ver el estado de sus cargas, descargar documentos y consultar su historial en cualquier momento — sin llamar, sin WhatsApp.</div></div>
-      <div class="roi-card"><div class="roi-num">30<span class="roi-unit">"</span></div><div class="roi-title">Aprobaciones desde el celular</div><div class="roi-desc">Contratación de flete, ingreso de mercadería especial, autorización de despacho urgente — cualquier aprobación se resuelve en 30 segundos desde el smartphone con My Fluig.</div></div>
-      <div class="roi-card"><div class="roi-num">0</div><div class="roi-title">Reportes manuales en Excel</div><div class="roi-desc">El dashboard de BI consolida automáticamente ocupación de depósitos, productividad del equipo y rentabilidad por cliente. Decisiones basadas en datos reales, en tiempo real.</div></div>
-      <div class="roi-card"><div class="roi-num">∞</div><div class="roi-title">Escalabilidad con JLG</div><div class="roi-desc">Si JLG suma nuevos depósitos, nuevos servicios o nuevos clientes — la plataforma TOTVS está lista. No hay que cambiar de sistema. Solo activar módulos y crecer.</div></div>
-    </div>
-  </div>
-</section>
-
-<!-- ROADMAP -->
-<section id="roadmap">
-  <div class="max-w">
-    <div class="reveal text-center">
-      <div class="section-label" style="justify-content:center;color:var(--celeste-claro)"><span style="background:var(--celeste);width:28px;height:3px;display:block"></span>Plan de implementación</div>
-      <h2 class="section-title" style="color:var(--blanco)">Roadmap para<br><em>JLG Logistic Group</em></h2>
-      <p class="section-intro" style="color:rgba(255,255,255,0.68);margin:0 auto">Implementación ágil y modular, sin parar la operación. Tiempos a confirmar en el diagnóstico inicial con el equipo de Xperts Consulting.</p>
-    </div>
-    <div class="roadmap-steps reveal">
-      <div class="roadmap-step">
-        <div class="step-bubble">1</div>
-        <div class="step-phase">~6 meses · Fase 1</div>
-        <div class="step-title">TOTVS WMS + ERP</div>
-        <div class="step-items">
-          <div class="step-item">Relevamiento de layout de depósitos, flujos y operaciones COMEX</div>
-          <div class="step-item">Configuración del TOTVS WMS: posiciones, reglas de almacenaje y coletores RF</div>
-          <div class="step-item">Activación de módulos: recepción, picking, expedición, cross-docking e inventario</div>
-          <div class="step-item">ERP Protheus: finanzas, facturación de servicios logísticos y AFIP</div>
-          <div class="step-item">Capacitación al equipo operativo en piso de depósito con coletores</div>
-          <div class="step-item">Go-live TOTVS WMS + ERP y soporte post-implementación</div>
-        </div>
-      </div>
-      <div class="roadmap-step">
-        <div class="step-bubble">2</div>
-        <div class="step-phase">~2 meses · Fase 2</div>
-        <div class="step-title">Fluig + Portal</div>
-        <div class="step-items">
-          <div class="step-item">Digitalización de flujos logísticos: ingreso, picking y despacho</div>
-          <div class="step-item">Portal de clientes B2B: trazabilidad de cargas en tiempo real</div>
-          <div class="step-item">Portal de clientes B2B activo: cada cuenta ve sus cargas en tiempo real</div>
-          <div class="step-item">My Fluig móvil: aprobaciones desde el celular para la dirección</div>
-          <div class="step-item">Integración WhatsApp: notificaciones automáticas a clientes</div>
-          <div class="step-item">Go-live y soporte post-implementación Fluig + Portal</div>
-        </div>
-      </div>
-      <div class="roadmap-step">
-        <div class="step-bubble">3</div>
-        <div class="step-phase">~3 semanas · Fase 3</div>
-        <div class="step-title">BI Analytics</div>
-        <div class="step-items">
-          <div class="step-item">Relevamiento de KPIs y necesidades de reporting ejecutivo</div>
-          <div class="step-item">Dashboard de ocupación de depósitos en tiempo real</div>
-          <div class="step-item">KPIs de productividad logística y rentabilidad por cliente</div>
-          <div class="step-item">Conexión nativa con ERP y Fluig ya implementados</div>
-          <div class="step-item">Capacitación a la dirección y analistas de JLG</div>
-          <div class="step-item">Go-live y optimización continua del ecosistema completo</div>
-        </div>
-      </div>
+      <div class="roi-card"><div class="roi-num">100<span class="roi-unit">%</span></div><div class="roi-title">Trazabilidad de operaciones COMEX</div><div class="roi-desc">Cada importación y exportación en Zona Franca La Plata queda registrada, documentada y trazable en el ERP — con cumplimiento aduanero automatizado y cero riesgo de compliance.</div></div>
+      <div class="roi-card"><div class="roi-num">−60<span class="roi-unit">%</span></div><div class="roi-title">Reducción de trabajo administrativo</div><div class="roi-desc">Facturación automática, conciliación bancaria sin intervención manual y aprobaciones desde el celular eliminan tareas repetitivas, liberando al equipo para el negocio real.</div></div>
+      <div class="roi-card"><div class="roi-num">90<span class="roi-unit">d</span></div><div class="roi-title">Predicción de demanda de compras</div><div class="roi-desc">La IA de Protheus predice con precisión las necesidades de insumos y servicios con hasta 90 días de anticipación — menos urgencias, mejores precios, mayor control.</div></div>
+      <div class="roi-card"><div class="roi-num">0</div><div class="roi-title">Instalaciones en cada computadora</div><div class="roi-desc">Con SmartClient WebApp, cualquier usuario de JLG accede al ERP desde el navegador en su PC, notebook o tablet — sin instalaciones, sin soporte técnico de escritorio.</div></div>
+      <div class="roi-card"><div class="roi-num">RT</div><div class="roi-title">Dashboard financiero en tiempo real</div><div class="roi-desc">Flujo de caja, cuentas a cobrar, rentabilidad por cliente y ocupación de depósitos actualizados en tiempo real — sin esperar el Excel del contador o el cierre de mes.</div></div>
+      <div class="roi-card"><div class="roi-num">∞</div><div class="roi-title">Escalabilidad sin límite</div><div class="roi-desc">Si JLG suma depósitos, servicios o nuevos clientes corporativos — el ERP Protheus crece con ellos. No hay límite de usuarios, módulos ni volumen de operaciones.</div></div>
     </div>
   </div>
 </section>
@@ -681,13 +644,13 @@
   <div class="max-w">
     <div class="reveal text-center">
       <div class="section-label" style="justify-content:center">Próximo paso</div>
-      <h2 class="section-title">¿JLG lista para <em>digitalizar</em><br>su operación logística?</h2>
-      <p class="section-intro">Agendemos una reunión de diagnóstico. En 60 minutos revisamos la operación actual y definimos el plan de implementación específico para JLG Logistic Group.</p>
+      <h2 class="section-title">¿JLG lista para dar el<br><em>salto tecnológico</em>?</h2>
+      <p class="section-intro">Agendemos una reunión de diagnóstico. En 60 minutos analizamos el sistema actual, definimos los módulos prioritarios y diseñamos el plan de migración a ERP Protheus específico para JLG Logistic Group.</p>
     </div>
     <div class="contact-grid reveal">
       <div class="contact-info">
         <div class="ci-title">Hablemos. Estamos listos para arrancar.</div>
-        <div class="ci-sub">Nuestro equipo especializado en logística y COMEX está listo para entender los desafíos específicos de JLG y diseñar una hoja de ruta a medida con TOTVS.</div>
+        <div class="ci-sub">Nuestro equipo especializado en ERP, COMEX y logística está listo para entender los desafíos actuales de JLG y diseñar una propuesta de migración a medida con TOTVS Protheus.</div>
         <div class="contact-points">
           <div class="contact-point">
             <div class="cp-icon">👩‍💼</div>
@@ -700,7 +663,7 @@
           <div class="contact-point">
             <div class="cp-icon">👩‍💻</div>
             <div>
-              <div class="cp-label">VP — Rocío Pardo</div>
+              <div class="cp-label">COO — Rocío Pardo</div>
               <div class="cp-val">rocio.pardo@xpertsconsulting.com</div>
               <div class="cp-val">+54 11 3233-5747</div>
             </div>
@@ -727,14 +690,17 @@
         <div class="form-group">
           <label>Módulo de mayor prioridad</label>
           <select>
-            <option>TOTVS WMS + ERP — Control total del depósito y finanzas</option>
-            <option>Fluig — Portal de clientes y procesos logísticos digitales</option>
-                        <option>BI — Dashboard operativo y KPIs en tiempo real</option>
-            <option>Suite completa TOTVS — Todo el ecosistema</option>
+            <option>Comercio Exterior (COMEX) — Zona Franca y operaciones aduaneras</option>
+            <option>Contabilidad Gerencial — Cierre contable y conciliación con IA</option>
+            <option>Financiero (NGF) — Flujo de caja y portal del cliente</option>
+            <option>Facturación & Portal de Ventas — Servicios logísticos y AFIP</option>
+            <option>Stock & Costos — Control de inventario y depósitos</option>
+            <option>Compras & Abastecimiento — Proveedores y fletes</option>
+            <option>Suite completa Protheus — Migración total del ERP actual</option>
           </select>
         </div>
-        <div class="form-group"><label>Comentario adicional</label><textarea placeholder="Contanos el desafío más urgente que enfrenta JLG hoy..."></textarea></div>
-        <button class="btn-submit">Quiero agendar mi reunión →</button>
+        <div class="form-group"><label>Comentario adicional</label><textarea placeholder="Contanos el mayor dolor que tiene JLG con el sistema actual..."></textarea></div>
+        <button class="btn-submit" id="submitBtn">Quiero agendar mi reunión →</button>
       </div>
     </div>
   </div>
@@ -743,35 +709,31 @@
 <!-- FOOTER -->
 <footer>
   <div class="footer-logos">
-    <span class="footer-logo">JLG Logistic Group</span>
+    <span class="footer-logo">JLG Logistic Group S.A.</span>
     <span class="footer-sep">×</span>
-    <span class="footer-logo">Xperts Consulting</span>
+    <span class="footer-logo">Xperts Consulting S.A.</span>
     <span class="footer-sep">×</span>
-    <span class="footer-logo">TOTVS</span>
+    <span class="footer-logo">TOTVS Protheus</span>
   </div>
   <div class="footer-legal">
     <strong>Propuesta comercial confidencial · 2026 · Buenos Aires, Argentina</strong><br>
-    Elaborada por Xperts Consulting para JLG Logistic Group · Uso exclusivo interno.<br>
-    Los datos, módulos y funcionalidades mencionados corresponden al portfolio oficial de TOTVS 2024–2026.
+    Elaborada por Xperts Consulting S.A. para JLG Logistic Group S.A. · Uso exclusivo interno.<br>
+    Los datos, módulos y funcionalidades mencionados corresponden al portfolio oficial de TOTVS Protheus 12.1.2410 — 2024/2026.
   </div>
 </footer>
 
 <script>
-  function showTab(tab) {
-    document.querySelectorAll('.sol-content').forEach(c => c.classList.remove('active'));
-    document.querySelectorAll('.sol-tab').forEach(t => t.classList.remove('active'));
-    document.getElementById('tab-' + tab).classList.add('active');
-    event.target.classList.add('active');
-  }
   const reveals = document.querySelectorAll('.reveal');
   const observer = new IntersectionObserver(entries => {
     entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
-  }, { threshold: 0.10 });
+  }, { threshold: 0.08 });
   reveals.forEach(r => observer.observe(r));
-  document.querySelector('.btn-submit').addEventListener('click', function(e) {
+
+  document.getElementById('submitBtn').addEventListener('click', function(e) {
     e.preventDefault();
-    this.textContent = '✓ ¡Reunión solicitada! Te contactamos pronto.';
+    this.textContent = '✓ ¡Reunión solicitada! Te contactamos a la brevedad.';
     this.style.background = 'var(--azul)';
+    this.style.color = 'var(--blanco)';
   });
 </script>
 </body>
